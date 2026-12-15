@@ -1,5 +1,7 @@
 # astronot-cekkutipan 🚀🔍
 
+> 📦 Bagian dari kumpulan [**astronot**](https://github.com/Afiq222/astronot): 5 skill Claude Code buat pejuang skripsi, TA, dan tesis.
+
 Skill [Claude Code](https://docs.claude.com/en/docs/claude-code) buat **ngecek apakah kalimat bersitasi di naskahmu beneran didukung PDF sumbernya**, di halaman yang kamu sebut, terus nyetabilo kalimat sumbernya di salinan PDF biar kamu bisa lihat buktinya sendiri.
 
 ## Buat apa?
@@ -87,6 +89,8 @@ Beberapa alat coding berbasis AI selain Claude Code sudah mulai mendukung format
 ---
 
 ## 🚀 Seri astronot
+
+Semua skill ada di satu tempat: [**github.com/Afiq222/astronot**](https://github.com/Afiq222/astronot).
 
 | Skill | Buat apa |
 |---|---|
