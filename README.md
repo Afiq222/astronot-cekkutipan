@@ -58,6 +58,32 @@ Uji skrip: `python scripts/stabilo_kutipan.py --uji`. Siapkan folder PDF rujukan
 - Nomor halaman cetak sering beda dengan nomor halaman PDF; laporan nyebut keduanya kalau perlu.
 - Kalimat pengganti dari Claude itu saran. Tulis ulang pakai gayamu.
 
+## 🌍 Pakai di luar Claude Code
+
+Format skill ini (`SKILL.md` + `references/` + `scripts/`) adalah format **Agent Skills**, jadi nggak cuma jalan di Claude Code.
+
+### claude.ai dan aplikasi Claude Desktop
+
+1. Unduh repo ini: tombol **Code → Download ZIP**, atau zip folder hasil `git clone`. Pastikan di dalam zip ada satu folder yang berisi `SKILL.md`.
+2. Buka **Settings → Capabilities → Skills** (nama menunya bisa sedikit beda tergantung versi aplikasi), aktifkan eksekusi kode kalau diminta, lalu **unggah zip-nya**.
+3. Di percakapan baru, unggah berkas yang dibutuhkan, lalu ngobrol kayak biasa.
+
+✅ Jalan. Unggah naskah **dan** PDF rujukan yang mau dicek (jumlah berkas per percakapan terbatas, jadi cek per bab). `stabilo_kutipan.py` jalan di sandbox Claude dan salinan PDF berstabilonya bisa diunduh.
+
+### ChatGPT, Gemini, dan asisten AI lain
+
+Mereka nggak membaca `SKILL.md` secara otomatis, tapi isinya tetap bisa dipakai:
+
+1. Bikin asisten khusus (Custom GPT di ChatGPT, Gem di Gemini, atau fitur serupa).
+2. Tempel isi `SKILL.md` (tanpa bagian `---` di paling atas) ke kolom instruksi.
+3. Unggah berkas di folder `references/` sebagai berkas pengetahuan.
+
+⚠️ Pengecekan kutipan jalan kalau kamu unggah naskah dan PDF-nya, tapi stabilo PDF otomatis belum tentu bisa. Unggah juga `scripts/stabilo_kutipan.py` kalau asistennya punya fitur menjalankan Python (misalnya analisis data di ChatGPT), lalu minta dia menjalankannya.
+
+### Alat coding lain
+
+Beberapa alat coding berbasis AI selain Claude Code sudah mulai mendukung format `SKILL.md` yang sama. Cek dokumentasi alatmu soal letak folder skill-nya, lalu salin folder ini ke sana.
+
 ---
 
 ## 🚀 Seri astronot
