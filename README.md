@@ -95,6 +95,7 @@ Semua skill ada di satu tempat: [**github.com/Afiq222/astronot**](https://github
 | Skill | Buat apa |
 |---|---|
 | [astronot-nulis](https://github.com/Afiq222/astronot-nulis) | Nulis dan revisi naskah per versi, ditelaah dua "penelaah" |
+| [astronot-telaah](https://github.com/Afiq222/astronot-telaah) | Telaah naskah kayak dosen penguji dan telaah masukan dosen |
 | [astronot-cekkutipan](https://github.com/Afiq222/astronot-cekkutipan) | Cek kutipan terhadap PDF sumber, stabilo buktinya |
 | [astronot-nyaripaper](https://github.com/Afiq222/astronot-nyaripaper) | Nyari dan nyatet pencarian literatur secara sistematis |
 | [astronot-bacapaper](https://github.com/Afiq222/astronot-bacapaper) | Catatan baca satu paper dengan nomor halaman |
@@ -102,6 +103,8 @@ Semua skill ada di satu tempat: [**github.com/Afiq222/astronot**](https://github
 | [astronot-padatkan](https://github.com/Afiq222/astronot-padatkan) | Mangkas naskah yang kelebihan halaman tanpa ngubah isi |
 | [astronot-humanizer-id](https://github.com/Afiq222/astronot-humanizer-id) | Tulis ulang paragraf yang kerasa AI jadi natural |
 | [astronot-protokol](https://github.com/Afiq222/astronot-protokol) | Protokol eksperimen: pembekuan aturan dan penandaan butir |
+| [astronot-konteks](https://github.com/Afiq222/astronot-konteks) | Berkas konteks proyek biar sesi baru langsung nyambung |
+| [astronot-rilis](https://github.com/Afiq222/astronot-rilis) | Terbitin skill/proyek ke GitHub dengan aman dan gampang ditemukan |
 | [astronot-latiansidang](https://github.com/Afiq222/astronot-latiansidang) | Latian sidang bareng Claude sebagai dosen penguji |
 | [astronot-beresinfolder](https://github.com/Afiq222/astronot-beresinfolder) | Beresin folder TA tanpa ngehapus apa pun |
 
